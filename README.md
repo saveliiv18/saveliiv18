@@ -138,8 +138,8 @@ Hi! I am a sophomore at Stony Brook University pursuing dual majors in Computer 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=saveliiv18&show_icons=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF&border_color=30363D&hide_border=false&include_all_commits=false&count_private=false&card_width=450&line_height=16" />
-    <img height="200" width="49%" src="https://github-readme-stats.shion.dev/api?username=saveliiv18&show_icons=true&bg_color=FFFFFF&title_color=1F2328&text_color=1F2328&icon_color=1F2328&border_color=D0D7DE&hide_border=false&include_all_commits=false&count_private=false&card_width=450&line_height=16" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=saveliiv18&show_icons=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF&border_color=30363D&hide_border=false&include_all_commits=false&count_private=false&card_width=450&line_height=19" />
+    <img height="200" width="49%" src="https://github-readme-stats.shion.dev/api?username=saveliiv18&show_icons=true&bg_color=FFFFFF&title_color=1F2328&text_color=1F2328&icon_color=1F2328&border_color=D0D7DE&hide_border=false&include_all_commits=false&count_private=false&card_width=450&line_height=19" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=saveliiv18&layout=compact&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D&hide_border=false&card_width=450" />
