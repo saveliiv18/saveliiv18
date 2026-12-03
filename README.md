@@ -23,41 +23,114 @@ Hi! I am a sophomore at Stony Brook University pursuing dual majors in Computer 
 
 <h3>Programming Languages</h3>
 <p>
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk" />
-  <img src="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/R-0D1117?style=for-the-badge&logo=r" />
-  <img src="https://img.shields.io/badge/HTML%2FCSS-0D1117?style=for-the-badge&logo=html5" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python" />
+    <img src="https://img.shields.io/badge/Python-EAECEF?style=for-the-badge&logo=python&logoColor=1F2328" alt="Python" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk" />
+    <img src="https://img.shields.io/badge/Java-EAECEF?style=for-the-badge&logo=openjdk&logoColor=1F2328" alt="Java" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c" />
+    <img src="https://img.shields.io/badge/C-EAECEF?style=for-the-badge&logo=c&logoColor=1F2328" alt="C" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript" />
+    <img src="https://img.shields.io/badge/JavaScript-EAECEF?style=for-the-badge&logo=javascript&logoColor=1F2328" alt="JavaScript" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/R-0D1117?style=for-the-badge&logo=r" />
+    <img src="https://img.shields.io/badge/R-EAECEF?style=for-the-badge&logo=r&logoColor=1F2328" alt="R" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HTML%2FCSS-0D1117?style=for-the-badge&logo=html5" />
+    <img src="https://img.shields.io/badge/HTML%2FCSS-EAECEF?style=for-the-badge&logo=html5&logoColor=1F2328" alt="HTML/CSS" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MIPS_Assembly-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/MIPS_Assembly-EAECEF?style=for-the-badge" alt="MIPS Assembly" />
+  </picture>
 </p>
 
 <h3>Frameworks & Libraries</h3>
 <p>
-  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react" />
-  <img src="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite" />
-  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy" />
-  <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn" />
-  <img src="https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Seaborn-0D1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MediaPipe-0D1117?style=for-the-badge" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react" />
+    <img src="https://img.shields.io/badge/React-EAECEF?style=for-the-badge&logo=react&logoColor=1F2328" alt="React" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite" />
+    <img src="https://img.shields.io/badge/Vite-EAECEF?style=for-the-badge&logo=vite&logoColor=1F2328" alt="Vite" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy" />
+    <img src="https://img.shields.io/badge/NumPy-EAECEF?style=for-the-badge&logo=numpy&logoColor=1F2328" alt="NumPy" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas" />
+    <img src="https://img.shields.io/badge/Pandas-EAECEF?style=for-the-badge&logo=pandas&logoColor=1F2328" alt="Pandas" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn" />
+    <img src="https://img.shields.io/badge/scikit--learn-EAECEF?style=for-the-badge&logo=scikitlearn&logoColor=1F2328" alt="scikit-learn" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Matplotlib-EAECEF?style=for-the-badge" alt="Matplotlib" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Seaborn-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Seaborn-EAECEF?style=for-the-badge" alt="Seaborn" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MediaPipe-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/MediaPipe-EAECEF?style=for-the-badge" alt="MediaPipe" />
+  </picture>
 </p>
 
 <h3>Tools & Platforms</h3>
 <p>
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git" />
-  <img src="https://img.shields.io/badge/Unix_Shell-0D1117?style=for-the-badge&logo=gnubash" />
-  <img src="https://img.shields.io/badge/Lean_4-0D1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Mathlib-0D1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Lake-0D1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LaTeX-0D1117?style=for-the-badge&logo=latex" />
-  <img src="https://img.shields.io/badge/UML-0D1117?style=for-the-badge" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git" />
+    <img src="https://img.shields.io/badge/Git-EAECEF?style=for-the-badge&logo=git&logoColor=1F2328" alt="Git" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Unix_Shell-0D1117?style=for-the-badge&logo=gnubash" />
+    <img src="https://img.shields.io/badge/Unix_Shell-EAECEF?style=for-the-badge&logo=gnubash&logoColor=1F2328" alt="Unix Shell" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Lean_4-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Lean_4-EAECEF?style=for-the-badge" alt="Lean 4" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Mathlib-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Mathlib-EAECEF?style=for-the-badge" alt="Mathlib" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Lake-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Lake-EAECEF?style=for-the-badge" alt="Lake" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LaTeX-0D1117?style=for-the-badge&logo=latex" />
+    <img src="https://img.shields.io/badge/LaTeX-EAECEF?style=for-the-badge&logo=latex&logoColor=1F2328" alt="LaTeX" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/UML-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/UML-EAECEF?style=for-the-badge" alt="UML" />
+  </picture>
 </p>
 
 <h3>Languages</h3>
 <p>
-  <img src="https://img.shields.io/badge/English-0D1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Russian-0D1117?style=for-the-badge" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/English-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/English-EAECEF?style=for-the-badge" alt="English" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Russian-0D1117?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Russian-EAECEF?style=for-the-badge" alt="Russian" />
+  </picture>
 </p>
 
 
