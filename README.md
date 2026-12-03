@@ -2,7 +2,7 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Savelii+Vorotnikov;Computer+Science+%2B+Applied+Mathematics;AI+%7C+Machine+Learning+%7C+Quantitative+Finance"
+      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&cache=2&lines=Hi%2C+I'm+Savelii+Vorotnikov;Computer+Science+%2B+Applied+Mathematics;AI+%7C+Machine+Learning+%7C+Quantitative+Finance"
     />
     <img
       src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=1F2328&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Savelii+Vorotnikov;Computer+Science+%2B+Applied+Mathematics;AI+%7C+Machine+Learning+%7C+Quantitative+Finance"
